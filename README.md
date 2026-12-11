@@ -1,4 +1,4 @@
-# Assistance Hard TI — Portugal ( ▲ Lisboa & Porto
+# Assistance Hard TI — Portugal (Lisboa & Porto)
 
 Site institucional oficial da **Assistance Hard TI — Portugal** (extensão europeia da Assistance Hard TI Brasil).
 
