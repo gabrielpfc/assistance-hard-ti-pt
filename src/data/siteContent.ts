@@ -47,11 +47,11 @@ export const siteContent = {
     meetingNote:
       "Reuniões presenciais em sala reservada no coworking SBA Lisboa, para alinhamento e fechamento de contratos. Para o Porto, restante de Portugal e Europa, reuniões online via Google Meet.",
     fiscalNote:
-      "Faturamento totalmente regularizado em Portugal através de ENI (Empresário em Nome Individual), com emissão legal de recibos e faturas locais — sem burocracia tributária internacional para o cliente português.",
+      "Faturamento totalmente regularizado em Portugal, com emissão legal de recibos e faturas locais — sem burocracia tributária internacional para o cliente português.",
   },
 
   // --- Badges do Hero ---
-  heroBadges: ["Lisboa & Porto", "Faturamento ENI", "Contratação por Projeto"],
+  heroBadges: ["Lisboa & Porto", "Faturamento Regularizado", "Contratação por Projeto"],
 
   // --- Navbar ---
   nav: [
@@ -188,9 +188,9 @@ export const siteContent = {
       },
       {
         number: 4,
-        title: "Publicação, Infraestrutura & Faturamento ENI",
+        title: "Publicação, Infraestrutura & Faturamento Regularizado",
         description:
-          "Colocamos o sistema em produção com infraestrutura robusta e emitimos faturas legalmente regularizadas em Portugal via ENI.",
+          "Colocamos o sistema em produção com infraestrutura robusta e emitimos faturas legalmente regularizadas em Portugal.",
       },
     ],
   },
