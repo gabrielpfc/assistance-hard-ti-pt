@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react";
-import { Mail, Copy, Check, ExternalLink } from "lucide-react";
+import { Mail, Copy, Check, ExternalLink, Phone, MapPin } from "lucide-react";
 import { siteContent } from "../data/siteContent";
 
 export default function Contact() {
@@ -187,27 +187,64 @@ export default function Contact() {
             <div className="rounded-2xl bg-navy text-white p-7">
               <h3 className="text-lg font-bold">Contacto direto</h3>
               <p className="mt-2 text-sm text-white/70">
-                Fale diretamente connosco pelo e-mail oficial.
+                Fale diretamente connosco pelos canais oficiais.
               </p>
               <div className="mt-5 flex flex-col gap-3">
+                <a
+                  href={`mailto:${contact.email}`}
+                  className="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 transition-colors text-sm font-medium break-all"
+                >
+                  <Mail className="w-4 h-4 shrink-0" />
+                  {contact.email}
+                </a>
                 <button
                   onClick={copyEmail}
                   className="inline-flex items-center justify-between gap-2 px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 transition-colors text-sm font-medium"
                 >
                   <span className="flex items-center gap-2">
-                    <Mail className="w-4 h-4" />
-                    {contact.email}
+                    <Copy className="w-4 h-4 opacity-60" />
+                    Copiar e-mail
                   </span>
-                  {copied ? (
+                  {copied && (
                     <span className="flex items-center gap-1 text-emerald-400 text-xs font-semibold">
                       <Check className="w-3.5 h-3.5" />
                       {contactSection.copyEmailFeedback}
                     </span>
-                  ) : (
-                    <Copy className="w-4 h-4 opacity-60" />
                   )}
                 </button>
+                <a
+                  href={`tel:${contact.phone.replace(/\s/g, "")}`}
+                  className="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 transition-colors text-sm font-medium"
+                >
+                  <Phone className="w-4 h-4 shrink-0" />
+                  {contact.phone}
+                </a>
               </div>
+            </div>
+
+            {/* Localizações oficiais */}
+            <div className="rounded-2xl bg-white border border-slate-200 p-7">
+              <h3 className="text-base font-bold text-navy flex items-center gap-2">
+                <MapPin className="w-4 h-4 text-tech" />
+                Onde estamos
+              </h3>
+              <ul className="mt-4 space-y-3 text-sm text-slate-600">
+                <li>
+                  <span className="block font-semibold text-navy">Lisboa, Portugal</span>
+                  {siteContent.locations.lisbon.replace("Rua Fialho de Almeida, ", "")}
+                </li>
+                <li>
+                  <span className="block font-semibold text-navy">Orlando, EUA</span>
+                  {siteContent.locations.orlando.replace("W Pine St Ste 300, ", "").replace(", Estados Unidos", "")}
+                </li>
+                <li>
+                  <span className="block font-semibold text-navy">Curitiba, Brasil (matriz)</span>
+                  Rua Francisco Rocha, Batel
+                </li>
+              </ul>
+              <p className="mt-4 text-xs text-slate-500 leading-relaxed">
+                {siteContent.locations.note}
+              </p>
             </div>
 
             <a

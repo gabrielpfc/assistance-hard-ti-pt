@@ -19,13 +19,24 @@ export const siteContent = {
 
   // --- Contato ---
   contact: {
-    email: "gpapa.contato@gmail.com",
+    email: "contato@assistancehardti.com.br",
+    // Email temporário usado na criação do site PT (removido quando o oficial foi publicado):
+    // "gpapa.contato@gmail.com"
     // Preencha com o número oficial de WhatsApp quando disponível.
     // Exemplo: "https://wa.me/351XXXXXXXXX"
     // Deixe vazio ("") para que os botões levem ao formulário/e-mail.
     whatsappUrl: "",
+    phone: "+55 41 99849-4651",
     parentSite: "https://www.assistancehardti.com.br",
     parentSiteLabel: "Assistance Hard TI Brasil",
+  },
+
+  // --- Escritórios / Localizações (dados oficiais da matriz) ---
+  locations: {
+    lisbon: "Rua Fialho de Almeida, Lisboa, Portugal",
+    orlando: "W Pine St Ste 300, Orlando, FL, Estados Unidos",
+    curitiba: "Rua Francisco Rocha, bairro Batel, Curitiba – Paraná, Brasil",
+    note: "Atendimento presencial mediante agendamento prévio.",
   },
 
   // --- Pessoas ---

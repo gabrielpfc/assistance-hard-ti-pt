@@ -3,7 +3,6 @@ import { siteContent } from "../data/siteContent";
 export default function Footer() {
   const { nav, contact, footer, brand } = siteContent;
   const year = new Date().getFullYear();
-
   return (
     <footer className="bg-graphite text-white/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -58,13 +57,21 @@ export default function Footer() {
               <li>
                 <a
                   href={`mailto:${contact.email}`}
-                  className="hover:text-white transition-colors"
+                  className="hover:text-white transition-colors break-all"
                 >
                   {contact.email}
                 </a>
               </li>
+              <li>
+                <a
+                  href={`tel:${contact.phone.replace(/\s/g, "")}`}
+                  className="hover:text-white transition-colors"
+                >
+                  {contact.phone}
+                </a>
+              </li>
               <li>Lisboa · Porto · Todo Portugal</li>
-              <li>Reuniões no SBA Lisboa (presencial)</li>
+              <li>{siteContent.locations.note}</li>
             </ul>
           </div>
         </div>
