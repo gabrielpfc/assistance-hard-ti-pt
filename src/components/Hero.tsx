@@ -2,7 +2,7 @@ import { ArrowRight, Globe2 } from "lucide-react";
 import { siteContent } from "../data/siteContent";
 
 export default function Hero() {
-  const { hero, heroBadges } = siteContent;
+  const { hero } = siteContent;
 
   return (
     <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 bg-gradient-to-b from-light to-white overflow-hidden">
@@ -10,19 +10,6 @@ export default function Hero() {
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Texto */}
           <div className="order-2 lg:order-1">
-            {/* Badges */}
-            <div className="flex flex-wrap gap-2 mb-6">
-              {heroBadges.map((badge) => (
-                <span
-                  key={badge}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-semibold text-tech shadow-sm"
-                >
-                  <span className="w-1.5 h-1.5 rounded-full bg-tech" />
-                  {badge}
-                </span>
-              ))}
-            </div>
-
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy leading-tight tracking-tight">
               {hero.title}{" "}
               <span className="text-tech">{hero.highlight}</span>

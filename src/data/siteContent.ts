@@ -61,9 +61,6 @@ export const siteContent = {
       "Faturamento totalmente regularizado em Portugal, com emissão legal de recibos e faturas locais — sem burocracia tributária internacional para o cliente português.",
   },
 
-  // --- Badges do Hero ---
-  heroBadges: ["Lisboa & Porto", "Faturamento Regularizado", "Contratação por Projeto"],
-
   // --- Navbar ---
   nav: [
     { label: "Soluções", href: "#solucoes" },
