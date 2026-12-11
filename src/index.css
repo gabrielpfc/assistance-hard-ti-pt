@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0B2239;
+  --color-tech: #0066CC;
+  --color-graphite: #1F242D;
+  --color-light: #F8FAFC;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-slate-800 antialiased;
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: #0066CC;
+  color: #fff;
+}
